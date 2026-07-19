@@ -1,0 +1,17 @@
+{
+  "name": "slack-bot",
+  "version": "1.0.0",
+  "description": "Slack Bolt bot",
+  "main": "Creating.js",
+  "scripts": {
+    "start": "node Creating.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "@slack/bolt": "^3.19.0",
+    "axios": "^1.18.1",
+    "dotenv": "^16.3.1"
+  }
+}
