@@ -50,3 +50,4 @@ app.command("/meowski-catfact", async ({ ack, respond }) => {
 	await app.start();
 	console.log('⚡️ Bolt app is running');
 })();
+

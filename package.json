@@ -2,9 +2,9 @@
   "name": "slack-bot",
   "version": "1.0.0",
   "description": "Slack Bolt bot",
-  "main": "Creating.js",
+  "main": "index.js",
   "scripts": {
-    "start": "node Creating.js"
+    "start": "node index.js"
   },
   "keywords": [],
   "author": "",
